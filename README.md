@@ -95,7 +95,7 @@ A cada rodada, o programa exibe o mapa da estação, o setor atual, a bateria e 
 
 ## Vídeo
 
-(Inserir link)
+[Assistir à demonstração do MIPS: Isolation](https://youtu.be/n87yEPh_S80?is=BKpUMhy4qmRWFImh)
 
 ---
 
